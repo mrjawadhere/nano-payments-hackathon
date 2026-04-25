@@ -1,0 +1,28 @@
+{
+  "name": "proof-of-thought-payments",
+  "version": "1.0.0",
+  "description": "Payment module for Proof-of-Thought — Arc L1 + Circle Nanopayments + USDC",
+  "main": "src/payments/index.js",
+  "scripts": {
+    "setup": "node scripts/setup-wallets.js",
+    "fund": "node scripts/fund-wallets.js",
+    "test:connection": "node scripts/test-connection.js",
+    "test:transfer": "node scripts/test-transfer.js",
+    "test:entry": "node scripts/test-entry-fee.js",
+    "test:payout": "node scripts/test-payout.js",
+    "test:x402": "node scripts/test-x402.js",
+    "test:round": "node scripts/test-full-round.js",
+    "demo:4rounds": "node scripts/run-4-rounds.js",
+    "test:all": "npm run test:connection && npm run test:transfer && npm run test:entry && npm run test:payout"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.0",
+    "express": "^4.18.0",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {},
+  "author": "Proof-of-Thought Team — Person 3 (Payments)",
+  "license": "MIT"
+}
