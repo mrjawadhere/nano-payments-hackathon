@@ -1,0 +1,20 @@
+node_modules/
+.env
+data/demo-wallets.json
+data/platform-wallets.json
+*.log
+node_modules/
+    ```
+  
+  
+    If you've already added them, you need to "untrack" them without deleting them from your computer:
+    ```bash
+    git rm -r --cached node_modules
+    ```
+  
+  
+    Now, commit your `.gitignore` file and the removal of the tracked dependencies:
+    ```bash
+    git add .gitignore
+    git commit -m "chore: ignore node_modules"
+    ```
